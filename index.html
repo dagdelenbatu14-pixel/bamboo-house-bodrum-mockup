@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<title>Bamboo House · Gümbet, Bodrum · Uzakdoğu Mutfağı</title>
+<meta name="description" content="Gumbet'te Uzakdoğu mutfağı — sushi, wok ve Asya mezeleri. From the Far East to the Aegean"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Bamboo House",
+  "image": "https://bamboo-house-bodrum.example/og.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Gumbet, Zengin Huseyin Sk. No:21",
+    "addressLocality": "Bodrum",
+    "addressRegion": "Mugla",
+    "postalCode": "48400",
+    "addressCountry": "TR"
+  },
+  "servesCuisine": ["Asian", "Japanese", "Pan-Asian", "Sushi"],
+  "priceRange": "$$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.4",
+    "reviewCount": "286"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "17:30",
+    "closes": "01:00"
+  }],
+  "url": "https://bamboo-house-bodrum.example",
+  "telephone": "+905000000000"
+}
+</script>
+<style>
+:root {
+  --bamboo: #5a7a4a;
+  --bamboo-2: #4a6a3c;
+  --lacquer: #1a1a18;
+  --lacquer-2: #0f0f0e;
+  --lantern: #a8443d;
+  --jade: #7da38a;
+  --cream: #f4ede0;
+  --paper: #fbf6ec;
+  --ink: #1a1a18;
+  --line: rgba(26,26,24,.14);
+  --pad: clamp(20px, 5vw, 64px);
+  --max: 1260px;
+  --f-display: "Cormorant Garamond", serif;
+  --f-body: "Inter", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--f-body); color: var(--ink); background: var(--cream); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
+section { padding: clamp(80px, 14vw, 160px) 0; }
+
+.nav { position: sticky; top: 0; z-index: 30; background: rgba(244,237,224,.94); backdrop-filter: blur(12px); padding: 18px 0; border-bottom: 1px solid var(--line); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; }
+.brand { font-family: var(--f-display); font-style: italic; font-weight: 500; font-size: 1.5rem; color: var(--bamboo); text-decoration: none; line-height: 1; }
+.brand small { display: block; font-family: var(--f-body); font-style: normal; font-size: .64rem; letter-spacing: .3em; text-transform: uppercase; opacity: .55; margin-top: 4px; }
+.lang { display: inline-flex; align-items: center; gap: 10px; }
+.lang button { font-size: .76rem; padding: 6px 12px; border: 1px solid var(--line); background: transparent; color: rgba(26,26,24,.55); border-radius: 999px; cursor: pointer; letter-spacing: .1em; text-transform: uppercase; }
+.lang button.is-active { background: var(--bamboo); color: var(--cream); border-color: var(--bamboo); }
+.nav__cta { font-size: .8rem; padding: 11px 24px; background: var(--lantern); color: var(--cream); text-decoration: none; letter-spacing: .12em; text-transform: uppercase; font-weight: 500; border-radius: 0; margin-left: 16px; }
+
+.hero { padding: clamp(80px, 14vw, 160px) 0; background: var(--cream); position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; bottom: -100px; right: -80px; width: 360px; height: 360px; background: radial-gradient(circle, rgba(90,122,74,.22), transparent 70%); pointer-events: none; }
+.hero::after { content: ''; position: absolute; top: 40px; left: 30px; width: 120px; height: 120px; border: 2px solid rgba(168,68,61,.4); border-radius: 50%; pointer-events: none; }
+.hero__eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--lantern); margin: 0 0 32px; position: relative; }
+.hero h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.6rem, 7vw, 5.4rem); line-height: 1.04; margin: 0 0 16px; max-width: 920px; letter-spacing: -0.005em; position: relative; }
+.hero h1 em { font-style: italic; color: var(--bamboo); }
+.hero h1 .tr { display: block; font-size: 0.72em; color: rgba(26,26,24,.6); font-style: italic; font-weight: 400; margin-top: 12px; }
+.hero__sub { font-size: 1.1rem; max-width: 580px; color: rgba(26,26,24,.78); margin: 32px 0 44px; position: relative; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; position: relative; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; text-decoration: none; font-size: .85rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; transition: background .2s ease, color .2s ease; border-radius: 0; }
+.btn-primary { background: var(--bamboo); color: var(--cream); }
+.btn-primary:hover { background: var(--bamboo-2); }
+.btn-ghost { color: var(--lacquer); border: 1px solid var(--lacquer); }
+.btn-ghost:hover { background: var(--lacquer); color: var(--cream); }
+
+.hero__divider { margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+.hero__divider div { display: flex; flex-direction: column; gap: 4px; }
+.hero__divider dt { font-size: .66rem; letter-spacing: .24em; text-transform: uppercase; color: rgba(26,26,24,.5); }
+.hero__divider dd { margin: 0; font-family: var(--f-display); font-style: italic; font-size: 1.45rem; color: var(--bamboo); }
+
+.section-head { max-width: 720px; margin: 0 auto 80px; text-align: center; }
+.section-head .eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--lantern); margin: 0 0 18px; }
+.section-head h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; margin: 0 0 18px; }
+.section-head h2 em { font-style: italic; color: var(--bamboo); }
+.section-head p { color: rgba(26,26,24,.7); max-width: 480px; margin: 0 auto; font-size: 1.05rem; }
+.section-head p em { font-style: italic; color: var(--lantern); }
+
+.services { background: var(--paper); }
+.services__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.service { padding: 40px 32px; background: var(--cream); position: relative; border-left: 3px solid var(--bamboo); }
+.service__num { font-family: var(--f-display); font-style: italic; font-size: 1.2rem; color: var(--lantern); margin-bottom: 20px; letter-spacing: .08em; }
+.service h3 { font-family: var(--f-display); font-weight: 500; font-size: 1.65rem; margin: 0 0 12px; }
+.service p { color: rgba(26,26,24,.74); font-size: .96rem; margin: 0 0 24px; }
+.service ul { list-style: none; padding: 0; margin: 0; }
+.service li { padding: 8px 0; border-top: 1px solid rgba(26,26,24,.1); font-size: .88rem; color: rgba(26,26,24,.78); }
+.service li:first-child { border-top: 0; padding-top: 0; }
+
+.timeline { background: var(--lacquer); color: var(--cream); }
+.timeline .section-head h2, .timeline .section-head .eyebrow, .timeline .section-head p { color: var(--cream); }
+.timeline .section-head h2 em { color: var(--jade); }
+.timeline .section-head .eyebrow { color: var(--lantern); opacity: .95; }
+.timeline__grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+.tl { padding-top: 24px; border-top: 1px solid rgba(244,237,224,.22); }
+.tl__time { font-family: var(--f-display); font-style: italic; font-size: 1.5rem; color: var(--jade); margin-bottom: 8px; }
+.tl__title { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(244,237,224,.85); margin-bottom: 14px; }
+.tl__desc { font-size: .88rem; color: rgba(244,237,224,.7); }
+
+.about { background: var(--cream); }
+.about__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 8vw, 120px); align-items: center; }
+.about__text .eyebrow { font-size: .72rem; letter-spacing: .32em; text-transform: uppercase; color: var(--lantern); margin: 0 0 18px; }
+.about__text h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.2rem, 4.5vw, 3.2rem); line-height: 1.1; margin: 0 0 22px; }
+.about__text h2 em { font-style: italic; color: var(--bamboo); }
+.about__text p { color: rgba(26,26,24,.82); font-size: 1.08rem; margin: 1em 0; max-width: 480px; }
+.about__panel { background: var(--paper); border: 1px solid var(--line); padding: 40px; }
+.about__panel h4 { font-family: var(--f-display); font-style: italic; font-size: 1.4rem; margin: 0 0 6px; color: var(--bamboo); }
+.about__panel small { font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; color: rgba(26,26,24,.55); display: block; margin-bottom: 24px; }
+.about__panel dl { display: grid; grid-template-columns: 1fr; gap: 14px; margin: 0; }
+.about__panel dl > div { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.about__panel dl > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.about__panel dt { font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(26,26,24,.55); }
+.about__panel dd { margin: 0; font-family: var(--f-display); font-style: italic; font-size: 1.18rem; color: var(--lantern); }
+
+.proof { background: var(--paper); }
+.proof__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 8px; }
+.quote { padding: 32px; background: var(--cream); border-top: 3px solid var(--lantern); }
+.quote p { font-family: var(--f-display); font-style: italic; font-size: 1.18rem; line-height: 1.5; margin: 0 0 22px; }
+.quote footer { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(26,26,24,.55); }
+
+.final { background: var(--bamboo); color: var(--cream); text-align: center; position: relative; overflow: hidden; }
+.final::before { content: ''; position: absolute; top: -120px; right: -120px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle, rgba(168,68,61,.3), transparent 70%); pointer-events: none; }
+.final .wrap { position: relative; }
+.final h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 1.05; margin: 0 auto 22px; max-width: 800px; color: var(--cream); }
+.final h2 em { font-style: italic; color: var(--cream); text-decoration: none; }
+.final p { color: rgba(244,237,224,.85); font-size: 1.08rem; margin: 0 auto 40px; max-width: 500px; }
+.final .btn-primary { background: var(--lantern); color: var(--cream); }
+.final .btn-primary:hover { background: #8e3934; }
+.final .btn-ghost { color: var(--cream); border-color: var(--cream); }
+.final .btn-ghost:hover { background: var(--cream); color: var(--bamboo); }
+
+.foot { background: var(--lacquer-2); color: rgba(244,237,224,.55); padding: 32px 0; font-size: .82rem; }
+.foot__inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+
+.reveal { opacity: 0; transform: translateY(20px); transition: opacity .9s ease, transform .9s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+@media (max-width: 900px) {
+  .services__grid, .proof__grid { grid-template-columns: 1fr; }
+  .timeline__grid { grid-template-columns: 1fr 1fr; }
+  .about__grid { grid-template-columns: 1fr; }
+  .hero__divider { grid-template-columns: 1fr 1fr; gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top">Bamboo House<small>Gumbet · Bodrum</small></a>
+    <div style="display:flex; align-items:center;">
+      
+      <a class="nav__cta" href="https://wa.me/905000000000" target="_blank" rel="noopener">Mesajla Rezervasyon</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="hero__eyebrow">Gümbet · Bodrum · Pan-Asya Mutfağı</p>
+    <h1>Uzakdoğu'dan <em>Egeye,</em> bir akşam.
+    </h1>
+    <p class="hero__sub">Gumbet'te bambu duvarlar arasında bir Asya kaçamağı. Sushi şefimiz Tokyo'dan, wok ekibimiz Bangkok'tan; menü Bodrum'un yaz ritminde.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/905000000000" target="_blank" rel="noopener">Mesajla Rezervasyon</a>
+      <a class="btn btn-ghost" href="#menu">Menüyü Keşfet</a>
+    </div>
+    <dl class="hero__divider">
+      <div><dt>Açılış</dt><dd>17:30</dd></div>
+      <div><dt>Kapanış</dt><dd>01:00</dd></div>
+      <div><dt>Puan</dt><dd>4.4 / 5</dd></div>
+      <div><dt>Mutfak</dt><dd>Pan-Asian</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="services" id="menu">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Menünün Üç Bölümü</span>
+      <h2>Üç ayrı <em>tabak,</em> bir mutfak.</h2>
+      <p>Sushi tezgahından woka, mezelerden ana yemeklere — Asya'nın üç farklı geleneği aynı masada.</p>
+    </header>
+    <div class="services__grid">
+      <article class="service reveal">
+        <div class="service__num">— I.</div>
+        <h3>Sushi &amp; Sashimi</h3>
+        <p>Şef Hiroshi Tanaka'nın elinde, günlük gelen taze balık. Ege'de bulabileceğiniz en otantik tezgah.</p>
+        <ul>
+          <li>Bluefin tuna sashimi</li>
+          <li>Salmon nigiri, wasabi taze</li>
+          <li>Bamboo özel maki seçkisi</li>
+          <li>Omakase masası (8 kişilik)</li>
+        </ul>
+      </article>
+      <article class="service reveal">
+        <div class="service__num">— II.</div>
+        <h3>Wok Tabaklar</h3>
+        <p>Bangkok'tan gelen wok ekibimizin imza tabakları; alev, baharat ve hızlı pişirme.</p>
+        <ul>
+          <li>Pad Thai, jumbo karides</li>
+          <li>Beef Bulgogi, Kore biberi</li>
+          <li>Singapur tarzı eriştem</li>
+          <li>Sebzeli wok (vegan)</li>
+        </ul>
+      </article>
+      <article class="service reveal">
+        <div class="service__num">— III.</div>
+        <h3>Asya Mezeleri</h3>
+        <p>Yumuşak başlangıçlar — gyoza, edamame, bao ekmekleri. Aperitif kokteylleriyle eşleşir.</p>
+        <ul>
+          <li>El yapımı pork gyoza</li>
+          <li>Buhar bao, ördek dolgulu</li>
+          <li>Edamame, deniz tuzu</li>
+          <li>Tuna tartar, avokado</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="timeline">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Bir Akşamın Akışı</span>
+      <h2>Tezgahtan <em>bahçeye,</em> bir akşam.</h2>
+      <p>Erken aperitiften son tatlıya kadar — her saatin kendi tabakları var.</p>
+    </header>
+    <div class="timeline__grid">
+      <div class="tl reveal">
+        <div class="tl__time">17:30</div>
+        <div class="tl__title">Açılış</div>
+        <p class="tl__desc">Bambu fenerleri yakılır, tezgah hazırlanır.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">19:00</div>
+        <div class="tl__title">Aperitif</div>
+        <p class="tl__desc">Sake, yuzu kokteylleri, ilk mezeler.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">20:30</div>
+        <div class="tl__title">Sushi Servisi</div>
+        <p class="tl__desc">Omakase tezgahı açılır, ana servis başlar.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">22:00</div>
+        <div class="tl__title">Wok &amp; Ana Yemek</div>
+        <p class="tl__desc">Bahçede uzun masalar, alevde wok tabakları.</p>
+      </div>
+      <div class="tl reveal">
+        <div class="tl__time">01:00</div>
+        <div class="tl__title">Kapanış</div>
+        <p class="tl__desc">Mochi tatlısı, son içecekler, kapanış.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about__grid">
+    <div class="about__text reveal">
+      <span class="eyebrow">Şefin Yolculuğu</span>
+      <h2>Tokyo'dan <em>Bodrum'a,</em> uzun bir yol.</h2>
+      <p>Bamboo House'un kurucusu Şef Hiroshi Tanaka, on yıl Tokyo'da Ginza'nın ünlü tezgahlarında çalıştı. 2019'da Bodrum'a yerleşti; eşi Lale ile birlikte Gumbet'te bu mekanı açtı.</p>
+      <p>Mutfağımız Japon disiplini, Tay alevi ve Kore sıcaklığını aynı tabakta birleştirir. Balık her sabah Bodrum sahilinden alınır; soslar ve fermente malzemeler mutfakta hazırlanır.</p>
+    </div>
+    <aside class="about__panel reveal">
+      <h4>Bu Sezon · Yaz 2026</h4>
+      <small>Gumbet · Zengin Huseyin Sk. No:21</small>
+      <dl>
+        <div><dt>Kuruluş</dt><dd>2019</dd></div>
+        <div><dt>Kapasite</dt><dd>80 kişi</dd></div>
+        <div><dt>Şef</dt><dd>Hiroshi Tanaka</dd></div>
+        <div><dt>Wok ustası</dt><dd>Somchai P.</dd></div>
+        <div><dt>Misafir profili</dt><dd>TR + Asia + EU</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <header class="section-head">
+      <span class="eyebrow">Misafirlerimiz</span>
+      <h2>Söyledikleri <em>birkaç söz.</em></h2>
+    </header>
+    <div class="proof__grid">
+      <blockquote class="quote reveal">
+        <p>"Bodrum'da otantik sushi bulmak zor. Bamboo House'un omakase tezgahı, İstanbul'un en iyilerinden geri kalmıyor."</p>
+        <footer>— Selin K. · Temmuz 2025</footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>"Pad Thai for two, bao for the table — the wok station alone is worth the trip from Yalikavak."</p>
+        <footer>— Marcus &amp; Ana · Ağustos 2025</footer>
+      </blockquote>
+      <blockquote class="quote reveal">
+        <p>"Bambu bahçesinde akşam yemeği yemek, Bodrum'da değil de Bali'de gibi hissettiriyor. Servis çok özenli."</p>
+        <footer>— Burak &amp; Ela · Eylül 2025</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="iletisim">
+  <div class="wrap">
+    <h2>Bambu bahçesinde <em>bir masa</em> sizi bekliyor.</h2>
+    <p>Hafta sonları için en az iki gün önceden rezervasyon öneririz. Omakase tezgahı için ayrı kontenjan tutuyoruz.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="https://wa.me/905000000000" target="_blank" rel="noopener">Mesajla Rezervasyon</a>
+      <a class="btn btn-ghost" href="https://maps.google.com/?q=Bamboo+House+Gumbet+Bodrum" target="_blank" rel="noopener">Yol Tarifi</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span>© 2026 Bamboo House · Gumbet, Bodrum</span>
+    <span>@bamboohousebodrum</span>
+  </div>
+</footer>
+
+<script>
+const io = new IntersectionObserver((es) => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
